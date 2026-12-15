@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #ece3d3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+h1 {
+    margin-top: 20px;
+    color: #4b382a;
+    text-align: center;
+}
+
+.toolbar {
+    background: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 15px;
+}
+
+button {
+    background: #795538;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #543a26;
+}
+
+#board {
+    position: relative;
+    width: 90%;
+    min-height: 500px;
+    flex-grow: 1;
+    background: url('slike/pluto.png');
+    background-size: cover;
+    border-radius: 12px;
+    box-shadow: inset 0 4px 15px rgba(0,0,0,0.3);
+    overflow: hidden;
+}
+
+.note, .quote, .pinned-img {
+    position: absolute;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: move;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: transform 0.1s ease;
+}
+
+.note.color1 { background: #fdfd96; }
+.note.color2 { background: #ffb6b9; }
+.note.color3 { background: #c6f1e7; }
+.note.color4 { background: #f6d6ad; }
+.note.color5 { background: #d4a5a5; }
+.note.color6 { background: #b5ead7; }
+
+.note {
+    min-width: 100px;
+    min-height: 60px;
+    max-width: 200px;
+    font-size: 14px;
+    outline: none;
+}
+
+.quote {
+    font-family: Georgia, serif;
+    color: #4b382a;
+    background: #fff5e6;
+    font-style: italic;
+    text-align: center;
+    width: 200px;
+    outline: none;
+}
+
+.pinned-img img {
+    width: 120px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.delete-btn {
+    position: absolute;
+    top: 2px;
+    right: 6px;
+    background: transparent;
+    border: none;
+    color: #b30000;
+    font-size: 18px;
+    padding: 0;
+    cursor: pointer;
+    opacity: 0;
+    z-index: 1000;
+    transition: opacity 0.2s ease;
+}
+
+.note:hover .delete-btn,
+.pinned-img:hover .delete-btn,
+.quote:hover .delete-btn {
+    opacity: 1;
+}
+
+.delete-btn:hover {
+    background: transparent;
+    transform: scale(1.15);
+}
+
+footer {
+    font-size: 13px;
+    color: #5b4636;
+    text-align: center;
+    margin: 10px;
+}
+
