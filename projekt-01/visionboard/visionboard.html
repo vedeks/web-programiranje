@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vision Board</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../mail.css">
 </head>
 <body>
 
@@ -17,11 +18,43 @@
         <button id="addQuoteBtn">+ Citat</button>
         <button id="saveBtn">Snimi</button>
         <button id="savePdfBtn">Snimi kao PDF</button>
+        <button id="sendMailBtn">Pošalji mailom</button>
         <button id="clearBtn">Očisti ploču</button>
     </div>
 
     <div id="board"></div>
 
+    
+<div id="mailModal" class="mail-modal">
+
+    <div class="mail-modal-content">
+
+        <h2>Pošalji mailom</h2>
+
+        <p>Unesite e-mail adresu primaoca.</p>
+
+        <form id="mailForm">
+
+            <input type="email"
+                   id="recipientEmail"
+                   placeholder="primjer@email.com"
+                   required>
+
+            <div class="mail-buttons">
+                <button type="submit">Pošalji</button>
+
+                <button type="button" id="cancelMailBtn">
+                    Poništi
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+    
     <footer>
         <p>Web programiranje 2025 © Internacionalna poslovno-informaciona akademija Tuzla</p>
     </footer>
@@ -29,6 +62,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
     <script src="javascript.js"></script>
+    <script src="../mail.js"></script>
 
 </body>
 </html>

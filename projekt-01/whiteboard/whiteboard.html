@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../mail.css">
     <title>Interaktivni Whiteboard</title>
 </head>
 <body>
@@ -23,17 +24,50 @@
         <button id="clearBtn">Čista ploča</button>
         <button id="saveBtn">Snimi</button>
         <button id="savePdfBtn">Snimi kao PDF</button>
+        <button id="sendMailBtn">Pošalji mailom</button>
 
     </div>
 
     <canvas id="board" width="900" height="500"></canvas>
 
+    
+<div id="mailModal" class="mail-modal">
+
+    <div class="mail-modal-content">
+
+        <h2>Pošalji mailom</h2>
+
+        <p>Unesite e-mail adresu primaoca.</p>
+
+        <form id="mailForm">
+
+            <input type="email"
+                   id="recipientEmail"
+                   placeholder="primjer@email.com"
+                   required>
+
+            <div class="mail-buttons">
+                <button type="submit">Pošalji</button>
+
+                <button type="button" id="cancelMailBtn">
+                    Poništi
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+    
     <footer>
         Web programiranje 2025 © Internacionalna poslovno-informaciona akademija Tuzla
     </footer>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
     <script src="javascript.js"></script>
+    <script src="../mail.js"></script>
 
 </body>
 </html>

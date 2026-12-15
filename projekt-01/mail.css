@@ -1,0 +1,63 @@
+.mail-modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    align-items: center;
+    justify-content: center;
+}
+
+.mail-modal-content {
+    background: white;
+    width: 350px;
+    max-width: 85%;
+    box-sizing: border-box;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+}
+
+.mail-modal-content h2 {
+    color: #243b53;
+    margin-top: 0;
+}
+
+.mail-modal-content p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.mail-modal-content input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+.mail-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.mail-buttons button {
+    background: #2457a7;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.mail-buttons button:hover {
+    background: #163b78;
+}
+
+#cancelMailBtn {
+    background: #64748b;
+}
