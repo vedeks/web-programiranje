@@ -32,7 +32,48 @@
 				75000<br>
 				Bosna i Hercegovina<br>
 				<a href="mailto:info@ipi-akademija.ba">info@ipi-akademija.ba</a></p>
+				
+<section class="contact-section">
+
+    <h2>Kontaktirajte nas</h2>
+
+    <p>Imate pitanje? Pošaljite nam poruku putem kontakt forme.</p>
+
+    <form id="contactForm">
+
+        <div class="form-group">
+            <label for="fullName">Ime i prezime:</label>
+            <input type="text" id="fullName"
+                   placeholder="Unesite ime i prezime" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">E-mail adresa:</label>
+            <input type="email" id="email"
+                   placeholder="Unesite e-mail adresu" required>
+        </div>
+
+        <div class="form-group">
+            <label for="subject">Predmet poruke:</label>
+            <input type="text" id="subject"
+                   placeholder="Unesite predmet" required>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Poruka:</label>
+            <textarea id="message" rows="6"
+                      placeholder="Napišite svoju poruku..." required></textarea>
+        </div>
+
+        <button type="submit">Pošalji poruku</button>
+        <button type="reset">Poništi</button>
+
+    </form>
+
+</section>
+
         </article>
         <footer>&copy; Internacionalna poslovno-informaciona akademija Tuzla</footer>
-    </body>
+    <script src="kontakt.js"></script>
+	</body>
 </html>
