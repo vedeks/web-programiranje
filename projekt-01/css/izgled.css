@@ -28,7 +28,7 @@ header, article
 nav
 {
     background-color: #c30f10;
-    padding:
+    padding: 0;
    
 }
 
@@ -181,4 +181,51 @@ button
     padding:10px 30px;
     border-radius:5px;
     
+}
+
+/* Student Fun Zone - padajuci meni */
+
+.dropdown {
+    position: relative;
+}
+
+nav .submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 230px;
+    background-color: #c30f10;
+    padding: 0;
+    margin: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+nav .submenu li {
+    display: block;
+}
+
+nav .submenu a {
+    display: block;
+    padding: 12px 15px;
+    text-transform: none;
+    text-align: left;
+}
+
+nav .submenu a:hover {
+    background-color: #990c0d;
+    text-decoration: none;
+}
+
+.dropdown:hover .submenu,
+.dropdown:focus-within .submenu {
+    display: block;
+}
+#contentFrame {
+    width: 100%;
+    height: 850px;
+    border: none;
+    margin-top: 15px;
+    border-radius: 8px;
 }

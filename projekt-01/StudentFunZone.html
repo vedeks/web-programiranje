@@ -16,22 +16,34 @@
 					<li><a href="index.html">O kursevima</a></li>
 					<li><a href="popis.html">Popis kurseva</a></li>
 					<li><a href="raspored.html">Raspored kurseva</a></li>
-					<li><a href="StudentFunZone.html">Student Fun Zone</a></li>
+<li class="dropdown">
+    <a href="StudentFunZone.html">Student Fun Zone ▾</a>
+
+    <ul class="submenu">
+        <li><a href="StudentFunZone.html?page=bingo">Bingo</a></li>
+        <li><a href="StudentFunZone.html?page=kviz">Kviz</a></li>
+        <li><a href="StudentFunZone.html?page=whiteboard">Interaktivni Whiteboard</a></li>
+        <li><a href="StudentFunZone.html?page=visionboard">Vision Board</a></li>
+        <li><a href="StudentFunZone.html?page=kanban">Kanban Board</a></li>
+    </ul>
+</li>
 					<li><a href="kontakt.html">Kontakt</a></li>
 				</ul>
 			</nav>
 		</header>
 		<article>
-		<h2>Student Fun Zone</h2>
-        <p>Odaberite jednu igru!</p>
-	
-<ul>
-            <li><a href="bingo.html">Bingo</a></li>
-            <li><a href="kviz.html">Kviz</a></li>
-            
-        </ul>
-        
-        </article>
+    <h2>Student Fun Zone</h2>
+
+    <p id="welcomeText">
+        Odaberite aktivnost iz padajućeg menija!
+    </p>
+
+    <iframe id="contentFrame"
+            title="Student Fun Zone sadržaj"
+            style="display: none;">
+    </iframe>
+</article>
         <footer>&copy; Internacionalna poslovno-informaciona akademija Tuzla</footer>
-    </body>
+    <script src="funzone.js"></script>
+	</body>
 </html>
