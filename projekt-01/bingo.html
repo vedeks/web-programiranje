@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bingo Challenge</title>
+    <link rel="stylesheet" href="bingo.css">
+</head>
+<body>
+
+    <h1>B I N G O</h1>
+
+    <p>Pronađi nekoga ko...</p>
+
+
+    <table>
+        <tr>
+            <td>Putovao je van zemlje.</td>
+            <td>Letio je avionom.</td>
+            <td>Ima više od troje braće i sestara.</td>
+            <td>Ima pet ili više kućnih ljubimaca.</td>
+            <td>Voli jesti kisele krastavce.</td>
+        </tr>
+
+        <tr>
+            <td>Igra košarku.</td>
+            <td>Voli Disney-eve crtane filmove.</td>
+            <td>Voli crtati.</td>
+            <td>Voli HTML.</td>
+            <td>Zna roniti.</td>
+        </tr>
+
+        <tr>
+            <td>Omiljena boja je narančasta.</td>
+            <td>Ne voli plažu.</td>
+            <td class="free">SLOBODAN PROSTOR</td>
+            <td>Dobar je u matematici.</td>
+            <td>Nema kućne ljubimce.</td>
+        </tr>
+
+        <tr>
+            <td>Ne voli čokoladu.</td>
+            <td>Boji se pauka.</td>
+            <td>Voli peći kolačiće.</td>
+            <td>Svira instrument.</td>
+            <td>Alergičan je na mačke ili pse.</td>
+        </tr>
+
+        <tr>
+            <td>Slavi rođendan u oktobru.</td>
+            <td>Voli jesti sir.</td>
+            <td>Igra online igre.</td>
+            <td>Ne voli pizzu.</td>
+            <td>Voli pjevati.</td>
+        </tr>
+    </table>
+
+        <p>Skupi 5 potpisa zaredom - BINGO!</p>
+
+    <p>Svaka osoba može staviti inicijale na vaš papir samo dva puta.</p>
+
+    <button id="pdfBtn">Preuzmi kao PDF</button>
+
+<script>
+    const pdfBtn = document.getElementById("pdfBtn");
+
+    pdfBtn.addEventListener("click", () => {
+        window.print();
+    });
+</script>
+</body>
+</html>
