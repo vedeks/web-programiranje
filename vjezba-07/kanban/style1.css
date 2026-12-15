@@ -1,0 +1,151 @@
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #e8eef7;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #243b53;
+}
+
+.buttons {
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    background: #2457a7;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #163b78;
+}
+
+.board {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.column {
+    background: #ffffff;
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.column h2 {
+    margin-top: 0;
+    color: #243b53;
+}
+
+.task {
+    background: #fff7a8;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    cursor: grab;
+    user-select: none;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.task:active {
+    cursor: grabbing;
+}
+
+.dragging {
+    opacity: 0.5;
+    transform: scale(1.05);
+}
+
+.taskList {
+    min-height: 250px;
+}
+
+.column[data-status="todo"] {
+    border-top: 5px solid #e74c3c;
+}
+
+.column[data-status="progress"] {
+    border-top: 5px solid #f39c12;
+}
+
+.column[data-status="done"] {
+    border-top: 5px solid #27ae60;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+    background: #ffffff;
+    width: 300px;
+    max-width: 80%;
+    margin: 15% auto;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.modal-content h3 {
+    margin-top: 0;
+}
+
+.modal-content input {
+    width: 90%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.modal-buttons {
+    margin-top: 20px;
+}
+
+.modal-buttons button {
+    padding: 8px 15px;
+    margin: 0 10px;
+}
+
+#clearModal .modal-content p {
+    color: #555;
+}
+
+#clearYes {
+    background: #e74c3c;
+}
+
+footer {
+    margin-top: 25px;
+    font-size: 13px;
+    color: #555;
+}
+
+@media (max-width: 600px) {
+    .board {
+        flex-direction: column;
+    }
+}
+
