@@ -149,3 +149,45 @@ clearBtn.addEventListener("click", () => {
     localStorage.removeItem("visionBoardItems");
   }
 });
+
+
+const savePdfBtn = document.getElementById("savePdfBtn");
+
+savePdfBtn.addEventListener("click", async () => {
+
+    const screenshot = await html2canvas(board, {
+        scale: 2
+    });
+
+    const image = screenshot.toDataURL("image/png");
+
+    const { jsPDF } = window.jspdf;
+
+    const pdf = new jsPDF("landscape", "mm", "a4");
+
+    const maxWidth = 277;
+    const maxHeight = 155;
+
+    const ratio = Math.min(
+        maxWidth / screenshot.width,
+        maxHeight / screenshot.height
+    );
+
+    const width = screenshot.width * ratio;
+    const height = screenshot.height * ratio;
+
+    pdf.setFontSize(18);
+    pdf.text("Vision Board", 148.5, 15, {
+        align: "center"
+    });
+
+    pdf.addImage(image, "PNG",
+        (297 - width) / 2, 25, width, height);
+
+    pdf.setFontSize(10);
+    pdf.text("IPI Akademija - Web programiranje", 148.5, 195, {
+        align: "center"
+    });
+
+    pdf.save("visionboard.pdf");
+});

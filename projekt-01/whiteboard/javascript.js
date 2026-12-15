@@ -80,3 +80,28 @@ saveBtn.addEventListener("click", () => {
     link.click();
 });
 
+
+const savePdfBtn = document.getElementById("savePdfBtn");
+
+savePdfBtn.addEventListener("click", () => {
+
+    const { jsPDF } = window.jspdf;
+
+    const pdf = new jsPDF("landscape", "mm", "a4");
+
+    const image = canvas.toDataURL("image/png");
+
+    pdf.setFontSize(18);
+    pdf.text("Interaktivni Whiteboard", 148.5, 15, {
+        align: "center"
+    });
+
+    pdf.addImage(image, "PNG", 10, 25, 277, 153.89);
+
+    pdf.setFontSize(10);
+    pdf.text("IPI Akademija - Web programiranje", 148.5, 195, {
+        align: "center"
+    });
+
+    pdf.save("whiteboard.pdf");
+});
