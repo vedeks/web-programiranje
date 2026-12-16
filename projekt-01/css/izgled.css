@@ -643,3 +643,8 @@ article .activity-card {
         grid-template-columns: 1fr;
     }
 }
+
+.activity-card span,
+.course-icon {
+    display: none;
+}
