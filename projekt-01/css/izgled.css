@@ -309,3 +309,337 @@ nav .submenu a:hover {
     background-color: #475569;
 }
 
+/* Redizajn projekta */
+
+html {
+    background: #edf2f8;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 15px;
+    color: #243b53;
+    line-height: 1.7;
+}
+
+header, article {
+    width: 94%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+}
+
+header {
+    border-radius: 0 0 12px 12px;
+}
+
+header img {
+    max-width: 90%;
+    height: auto;
+    margin: 20px 5%;
+}
+
+article {
+    padding: 30px;
+    border-bottom: none;
+    min-height: 600px;
+}
+
+h2, h3 {
+    color: #17365d;
+}
+
+article a {
+    color: #2457a7;
+}
+
+/* Moderna navigacija */
+
+nav {
+    background: #142e50;
+    border-radius: 8px;
+    padding: 5px 10px;
+}
+
+nav > ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding: 0;
+}
+
+nav a {
+    text-transform: none;
+    font-size: 14px;
+    padding: 12px 18px;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+nav a:hover {
+    background: #2457a7;
+    text-decoration: none;
+}
+
+nav .submenu {
+    background: #142e50;
+    border-radius: 8px;
+    min-width: 240px;
+    padding: 6px;
+}
+
+nav .submenu a:hover {
+    background: #2457a7;
+}
+
+/* Hero sekcija */
+
+.hero {
+    background: linear-gradient(120deg, #142e50, #2457a7);
+    color: white;
+    padding: 60px 40px;
+    border-radius: 16px;
+    margin-bottom: 35px;
+}
+
+.hero-tag {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    color: #bdd7ff;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 46px);
+    line-height: 1.2;
+    margin: 18px 0;
+    color: white;
+}
+
+.hero p {
+    font-size: 17px;
+    max-width: 650px;
+    color: #dce8f7;
+    margin-bottom: 25px;
+}
+
+article .hero-btn {
+    display: inline-block;
+    background: #2457a7;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px 8px 5px 0;
+    transition: background 0.2s;
+}
+
+article .hero-btn:hover {
+    background: #163b78;
+}
+
+.hero .hero-btn {
+    background: white;
+    color: #17365d;
+}
+
+.hero .hero-btn:hover {
+    background: #dce8f7;
+}
+
+.hero .secondary-btn {
+    background: transparent;
+    color: white;
+    border: 1px solid #bdd7ff;
+}
+
+.hero .secondary-btn:hover {
+    background: #2457a7;
+}
+
+/* Informacije o kursevima */
+
+.about-section {
+    display: flow-root;
+    padding: 15px 0 30px;
+}
+
+.about-section img {
+    width: 35%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 12px;
+    margin: 0 0 20px 25px;
+}
+
+.courses-section {
+    clear: both;
+    margin: 30px 0;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.course-card {
+    background: #f5f7fb;
+    border: 1px solid #dbe4ef;
+    padding: 25px;
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.course-icon {
+    font-size: 32px;
+}
+
+.course-card h3 {
+    margin: 12px 0 5px;
+}
+
+.course-card p {
+    color: #64748b;
+    margin-bottom: 0;
+}
+
+/* Zavrsna sekcija */
+
+.info-section {
+    background: #e8eef7;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    margin-top: 35px;
+}
+
+.info-section h2 {
+    margin-top: 0;
+}
+
+footer {
+    background: #142e50;
+    color: white;
+    padding: 20px;
+    margin-top: 20px;
+    font-size: 13px;
+    text-align: center;
+}
+
+#contentFrame {
+    background: #f5f7fb;
+    border-radius: 12px;
+}
+
+/* Responsive dizajn */
+
+@media (max-width: 768px) {
+
+    header, article {
+        width: 100%;
+    }
+
+    article {
+        padding: 15px;
+    }
+
+    .hero {
+        padding: 35px 20px;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    article img {
+        float: none;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .about-section img {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 0 20px;
+    }
+
+    nav a {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+    nav .submenu {
+        left: auto;
+        right: 0;
+    }
+
+    .info-section {
+        padding: 20px;
+    }
+}
+
+/* Student Fun Zone kartice */
+
+.funzone-intro {
+    font-size: 17px;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+article .activity-card {
+    display: block;
+    background: #f5f7fb;
+    border: 1px solid #dbe4ef;
+    border-radius: 14px;
+    padding: 25px;
+    text-decoration: none;
+    color: #17365d;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.activity-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.activity-card span {
+    font-size: 36px;
+}
+
+.activity-card h3 {
+    margin: 12px 0 8px;
+}
+
+.activity-card p {
+    font-size: 14px;
+    font-weight: normal;
+    color: #64748b;
+}
+
+@media (max-width: 900px) {
+    .activity-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .activity-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -66,3 +66,13 @@ footer {
     color: #555;
     text-align: center;
 }
+
+body {
+    justify-content: flex-start;
+}
+
+canvas {
+    max-width: 100%;
+    height: auto;
+    max-height: none;
+}

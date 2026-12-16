@@ -2,6 +2,7 @@
 <html>
     <head>
         <meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Kursevi IPI</title>
 		<link rel="stylesheet" href="css/izgled.css" type="text/css" />
         <link rel="icon" href="favicon.ico" />
@@ -11,37 +12,138 @@
 			<a href="index.html">
 				<img src="slike/logo-ipi.png" alt="Kursevi IPI">
 			</a>
-			<nav>
-				<ul>
-					<li><a href="index.html">O kursevima</a></li>
-					<li><a href="popis.html">Popis kurseva</a></li>
-					<li><a href="raspored.html">Raspored kurseva</a></li>
-					<li><a href="StudentFunZone.htmlStudent Fun Zone</a></li>
-					<li><a href="kontakt.html">Kontakt</a></li>
-				</ul>
-			</nav>
+
+<nav>
+    <ul>
+        <li><a href="index.html">O kursevima</a></li>
+
+        <li><a href="popis.html">Popis kurseva</a></li>
+
+        <li><a href="raspored.html">Raspored kurseva</a></li>
+
+        <li class="dropdown">
+            <a href="StudentFunZone.html">Student Fun Zone ▾</a>
+
+            <ul class="submenu">
+                <li><a href="StudentFunZone.html?page=bingo">Bingo</a></li>
+                <li><a href="StudentFunZone.html?page=kviz">Kviz</a></li>
+                <li><a href="StudentFunZone.html?page=whiteboard">Interaktivni Whiteboard</a></li>
+                <li><a href="StudentFunZone.html?page=visionboard">Vision Board</a></li>
+                <li><a href="StudentFunZone.html?page=kanban">Kanban Board</a></li>
+            </ul>
+        </li>
+
+        <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+</nav>
+
 		</header>
-		<article>
-			<h2>O kursevima</h2>
-			<img src="slike/tecajevi1.png" alt="Kursevi IPI">
-			<p><a href="http://ipi-akademija.ba/" target="_blank">IPI akademija</a> više od pet godina održava stručne kurseve iz područja ICT-a.</p>
-			<p><strong>Kursevi IPI</strong> namijenjeni su svima zainteresiranima za stjecanje osnovnih znanja o upotrebi informacijsko-komunikacijskih tehnologija.</p>
-			<p>
-				Kursevi su podijeljeni u nekoliko skupina:
-				<ul>
-					<li>kursevi iz osnova upotrebe računara i <a href="http://hr.wikipedia.org/wiki/Internet" target="_blank">Interneta</a></li>
-					<li>kursevi o <em>web</em>-tehnologijama, izradi <em>web</em>-stranica i <em>web</em>-sjedišta</li>
-					<li>kursevi o informatičkoj sigurnosti</li>
-					<li>uvodni kursevi o <a href="http://www.linux.com" target="_blank">Linuxu</a> i drugi.</li>
-				</ul>
-			</p>
-			<p>Kursevi se održavaju u moderno opremljenim, klimatiziranim učionicama veličine 50m<sup>2</sup>.</p>
-			<p>Na osnovne kurseve mogu se prijaviti svi zainteresirani polaznici. Za polaznike koji su članovi akademske zajednice (studenti, nastavnici te uposlenici visokih učilišta i javnih znanstvenih instituta) osigurane su posebne pogodnosti (znatno niže cijene ili <strong>besplatni kursevi</strong>), a neke od pogodnosti primjenjuju se i na polaznike koji nisu članovi akademske zajednice. I za nezaposlene su osigurani popusti za pohađanje kurseva.</p>
-			<p>Objavljen je <a href="raspored.html">raspored kurseva</a> za tekući mjesec.</p>
-			<p>Za sva pitanja vezano za kurseve obratite se na <em>e-mail</em> adresu <a href="mailto:info@ ipi-akademija.ba ">info@ipi-akademija.ba </a>.</p>
-			
-			
-        </article>
+	
+<article>
+
+    <section class="hero">
+        <span class="hero-tag">IPI AKADEMIJA TUZLA</span>
+
+        <h1>Znanje za digitalnu budućnost.</h1>
+
+        <p>
+            Razvijajte svoje vještine kroz stručne kurseve
+            i savremene informacijske tehnologije.
+        </p>
+
+        <a class="hero-btn" href="popis.html">
+            Istraži kurseve
+        </a>
+
+        <a class="hero-btn secondary-btn" href="StudentFunZone.html">
+            Student Fun Zone
+        </a>
+    </section>
+
+    <section class="about-section">
+
+        <h2>O našim kursevima</h2>
+
+        <img src="slike/tecajevi1.png" alt="Kursevi IPI">
+
+        <p>
+            IPI Akademija više od pet godina održava
+            stručne kurseve iz područja ICT-a.
+        </p>
+
+        <p>
+            Kursevi su namijenjeni svima zainteresiranim
+            za stjecanje znanja o informacijsko-komunikacijskim
+            tehnologijama.
+        </p>
+
+        <p>
+            Nastava se održava u moderno opremljenim
+            i klimatiziranim učionicama.
+        </p>
+
+        <p>
+            Studentima, članovima akademske zajednice
+            i nezaposlenim osobama dostupne su posebne pogodnosti.
+        </p>
+
+    </section>
+
+    <section class="courses-section">
+
+        <h2>Oblasti kurseva</h2>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+                <span class="course-icon">💻</span>
+                <h3>Računari i internet</h3>
+                <p>Osnove korištenja računara i interneta.</p>
+            </div>
+
+            <div class="course-card">
+                <span class="course-icon">🌐</span>
+                <h3>Web tehnologije</h3>
+                <p>Izrada modernih web stranica i aplikacija.</p>
+            </div>
+
+            <div class="course-card">
+                <span class="course-icon">🔒</span>
+                <h3>Informatička sigurnost</h3>
+                <p>Osnove zaštite podataka i sigurnosti sistema.</p>
+            </div>
+
+            <div class="course-card">
+                <span class="course-icon">🐧</span>
+                <h3>Linux</h3>
+                <p>Uvod u Linux operativni sistem.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="info-section">
+
+        <h2>Zainteresirani ste za naše kurseve?</h2>
+
+        <p>
+            Pogledajte raspored kurseva ili nas kontaktirajte
+            za dodatne informacije.
+        </p>
+
+        <a class="hero-btn" href="raspored.html">
+            Raspored kurseva
+        </a>
+
+        <a class="hero-btn" href="kontakt.html">
+            Kontaktirajte nas
+        </a>
+
+    </section>
+
+</article>
+
         <footer>&copy; Internacionalna poslovno-informaciona akademija Tuzla</footer>
     </body>
 </html>
