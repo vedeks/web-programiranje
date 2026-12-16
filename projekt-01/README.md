@@ -100,6 +100,32 @@ potrebna je internetska konekcija.
 - Validacija obaveznih polja.
 - Priprema poruke pomoću mailto metode.
 
+## Interaktivni akvarijum
+
+Akvarijum omogućava korisnicima kreiranje i uređivanje
+vlastitog podvodnog svijeta.
+
+Funkcionalnosti:
+- Dodavanje pet različitih vrsta riba.
+- Dodavanje četiri vrste dekoracija.
+- Povlačenje, premještanje i brisanje elemenata.
+- Promjena boje vode.
+- Izvoz akvarijuma u PNG i PDF format.
+- Slanje putem e-maila korištenjem mailto metode.
+
+Dodatne funkcionalnosti:
+- Podjela akvarijuma na tri zone staništa.
+- Animacija plivanja i mjehurića.
+- Hranjenje riba.
+- Čuvanje akvarijuma pomoću localStorage.
+- Brojač riba i dekoracija.
+
+Tehnologije: HTML, CSS, JavaScript i Canvas API.
+
+Grafički resursi: ilustracije riba i dekoracija
+programski su nacrtane pomoću Canvas API-ja,
+bez korištenja vanjskih slika.
+
 ## Navigacija i integracija
 
 Sve aktivnosti dostupne su putem padajućeg menija

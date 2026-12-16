@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Interaktivni akvarijum</title><link rel="stylesheet" href="akvarijum.css"></head>
+<body>
+<main>
+<h1>Interaktivni akvarijum</h1>
+<p class="intro">Izaberi ribe i dekoracije, uredi njihov raspored i napravi svoj podvodni svijet.</p>
+<div class="toolbar">
+<div class="control"><label for="fish">Vrsta ribe</label><select id="fish"><option value="gold">Zlatna ribica</option><option value="clown">Riba klaun</option><option value="betta">Betta</option><option value="neon">Neon tetra</option><option value="cat">Som</option></select><button id="addFish">Dodaj ribu</button></div>
+<div class="control"><label for="decor">Dekoracija</label><select id="decor"><option value="plant">Vodena trava</option><option value="rock">Kamenje</option><option value="shell">Školjka</option><option value="coral">Koralj</option><option value="dzeko">Edin Džeko</option></select><button id="addDecor">Dodaj dekoraciju</button></div>
+<div class="control"><label for="water">Boja vode</label><input id="water" type="color" value="#367da5"><label class="check"><input id="zones" type="checkbox" checked> Zone staništa</label><label class="check"><input id="swim" type="checkbox" checked> Plivanje</label></div>
+</div>
+<div class="actions"><button id="feed">Nahrani ribe</button><button id="remove" disabled>Obriši odabrano</button><button id="save">Sačuvaj</button><button id="clear" class="secondary">Očisti</button></div>
+<div class="tank"><canvas id="tank" width="1000" height="580" tabindex="0" aria-label="Akvarijum. Odaberi i povuci ribu ili dekoraciju."></canvas></div>
+<div class="status"><span id="count"></span><span id="status" role="status">Klikni na element za odabir. Povuci za premještanje.</span></div>
+<div class="actions exports"><button id="png">Snimi kao PNG</button><button id="pdf">Snimi kao PDF</button><button id="sendMailBtn">Pošalji mailom</button></div>
+<p class="hint">Zone: površina (Betta), sredina (zlatna ribica, klaun, neon tetra), dno (som). Isključi zone za slobodno premještanje. Tipka Delete briše odabrani element. Hranjenjem se ribe privlače prema hrani.</p>
+</main>
+<dialog id="mailModal"><h2>Pošalji mailom</h2><p>Unesite e-mail adresu primaoca.</p><form id="mailForm"><label for="recipientEmail">E-mail adresa</label><input id="recipientEmail" type="email" placeholder="primjer@email.com" required><p class="hint">Poruka sadrži pregled akvarijuma. PNG ili PDF priložite ručno.</p><div class="actions"><button type="submit">Pošalji</button><button type="button" id="cancelMailBtn" class="secondary">Poništi</button></div></form></dialog>
+<script src="akvarijum.js"></script>
+</body></html>

@@ -3,7 +3,8 @@ const pages = {
     kviz: "kviz.html",
     whiteboard: "whiteboard/whiteboard.html",
     visionboard: "visionboard/visionboard.html",
-    kanban: "kanban/kanban.html"
+    kanban: "kanban/kanban.html",
+    akvarijum: "akvarijum/akvarijum.html"
 };
 
 const params = new URLSearchParams(window.location.search);
